@@ -7,7 +7,7 @@ Public release hub for **Atharv Mod**, the custom student companion Android app 
 ## Download Latest Release
 
 - **[Download Latest APK (Releases Page)](https://github.com/waguri-paglu/atharv-mod-releases/releases/latest)**
-- **Direct APK (`v1.6.5`):** [`AtharvMod-v1.6.5-debug.apk`](https://github.com/waguri-paglu/atharv-mod-releases/releases/download/v1.6.5/AtharvMod-v1.6.5-debug.apk)
+- **Direct APK (`v1.6.6`):** [`AtharvMod-v1.6.6-debug.apk`](https://github.com/waguri-paglu/atharv-mod-releases/releases/download/v1.6.6/AtharvMod-v1.6.6-debug.apk)
 
 ## How to Install (Android 8.0+)
 
@@ -19,7 +19,7 @@ Public release hub for **Atharv Mod**, the custom student companion Android app 
 ## Key Features & Content Library
 
 ### 📚 Study Material Library (`747` Files • `71` Subfolders • **`10.41 GB`**)
-Recursive Google Drive browser with deep search, Drive link viewing for PDFs, and **permanent offline caching** for interactive `.json` assignment/Q&A documents:
+Recursive Google Drive browser with header Search button, frosted cross-folder Material Search overlay (folder-path breadcrumbs & direct folder jump), Drive link viewing for PDFs, and **permanent offline caching** for interactive `.json` assignment/Q&A documents:
 - **Chemistry (JEE) — `263` files:** UC Notes (42), Handwritten Notes (27), Inorganic Notes (51 — Amitabh Sharma Sir & Vishal Joshi Sir), Organic Notes (51 — Pankaj Sir EaJEE, Rohit Agarwal Sir & Surendra K Mishra Sir), Physical Notes (30 — Akhilesh Kumar Kanther Sir & Dr. Gopal Chaturvedi Sir), PW Arjuna/Lakshya/Prayas Modules (13), Reference Books (6), Varun Adv Revision (42).
 - **Maths (JEE) — `257` files:** Allen Class 12 JEE Modules (12), Extra/UC Notes (45), Handwritten Notes (24), Rajeev Rastogi Sir (62), Vikas Gupta Sir (71), PW Arjuna/Lakshya/Prayas Modules (13), Reference Books (10), Varun Adv Revision (19).
 - **Physics (JEE) — `205` files:** Extra/UC Notes (43), Handwritten Notes (36), Nithin Sachan Sir (77 incl. `INPHO`), PW Arjuna/Lakshya/Prayas Modules (14), Reference Books (10), Varun Adv Revision (22).
