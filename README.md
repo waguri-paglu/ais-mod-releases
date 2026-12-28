@@ -7,7 +7,7 @@ Public release hub for **Atharv Mod**, the custom student companion Android app 
 ## Download Latest Release
 
 - **[Download Latest APK (Releases Page)](https://github.com/waguri-paglu/atharv-mod-releases/releases/latest)**
-- **Direct APK (`v1.6.6`):** [`AtharvMod-v1.6.6-debug.apk`](https://github.com/waguri-paglu/atharv-mod-releases/releases/download/v1.6.6/AtharvMod-v1.6.6-debug.apk)
+- **Direct APK (`v1.7.1`):** [`AtharvMod-v1.7.1-debug.apk`](https://github.com/waguri-paglu/atharv-mod-releases/releases/download/v1.7.1/AtharvMod-v1.7.1-debug.apk)
 
 ## How to Install (Android 8.0+)
 
