@@ -7,7 +7,7 @@ Public release hub for **Atharv Mod**, the custom student companion Android app 
 ## Download Latest Release
 
 - **[Download Latest APK (Releases Page)](https://github.com/waguri-paglu/atharv-mod-releases/releases/latest)**
-- **Direct APK (`v1.7.1`):** [`AtharvMod-v1.7.1-debug.apk`](https://github.com/waguri-paglu/atharv-mod-releases/releases/download/v1.7.1/AtharvMod-v1.7.1-debug.apk)
+- **Direct APK (`v2.0.0`):** [`AtharvMod-v2.0.0-debug.apk`](https://github.com/waguri-paglu/atharv-mod-releases/releases/download/v2.0.0/AtharvMod-v2.0.0-debug.apk)
 
 ## How to Install (Android 8.0+)
 
@@ -50,22 +50,22 @@ Recursive Google Drive browser with header Search button, frosted cross-folder M
 - **100% Zero-WebView Native LaTeX & Diagrams:** Textbook inline `JLatexMathDrawable` typesetting + synchronous `AndroidSVG` (zoomable light-paper cards), Markdown comparison tables, and zero Chromium WebView crashes.
 - **Home & Planner Dashboard:** Attendance/schedule summary, live announcements, upcoming exam countdown, 3-day answer key result watch (cloud score prediction), and interactive **Exam Performance Trend** chart.
 - **Exams & Toppers Analysis:** Competitive + Regular/Board exam breakdowns with score, rank, toppers leaderboard, OMR review, What-If simulator, and automatic Mistake Notebook sync.
-- **Liquid Glass UI:** Dynamic Material You palettes, frosted blur overlay dialogs, dark & light modes.
+- **Atharv Mod 2.0 Spatial Liquid Glass UI:** Ground-up redesign with new liquid-chrome-glass **"A"** app logo, bundled **Space Grotesk** + **Inter** fonts, 6 architectural light mood wallpapers, opaque matte grouped sheets, and iOS 26 dual-capsule floating dock with real AGSL refraction.
 
-## Latest Changelog — `v1.6.5` (Build 12)
+## Latest Changelog — `v2.0.0` (Build 16)
 
-- Added **`4. Whole JEE Exam Paper`** mock dialog (Exam Type / Year / Exact Paper / Timer only).
-- Split **`dialog-1` Chapter & Topic Picker** into 3 separate **Physics (17)**, **Chemistry (13)**, and **Maths (15)** sections with quick-jump pills and **3 independent chapter+topic search boxes**.
-- Built on `v1.6.4`'s zero-WebView inline `JLatexMathDrawable` engine, SVG 2.0 `auto-start-reverse` fix across 191 PYQ papers & assignment MO diagrams, Markdown tables, full CPT/PPT quotas, and Supabase-synced Home Mock Drill Tracker.
+- **Complete ground-up UI redesign** built from scratch: new liquid-chrome-glass **"A"** logo, static **Space Grotesk** & **Inter** fonts, sculpted diagonal architectural light wallpapers (6 dark/light moods), clean opaque matte grouped sheets, and iOS 26 dual-capsule floating dock (**Today / Exams / Library / Study** + detached **Studio** orb) with real AGSL refraction & Live Optics Studio.
+- Rebuilt **Sign In**, **Today**, **Exams**, **Library**, **Study**, and **Studio** screens from scratch while keeping zero-WebView `JLatexMathDrawable` + `AndroidSVG 1.4` math/diagram rendering.
+- Fixed nested scrolling crash on **Study → Mocks**, tightened active dock pill legibility, and kept Custom Mock Drill CTA on a single line.
 
-**SHA-256 (`AtharvMod-v1.6.5-debug.apk`):**
+**SHA-256 (`AtharvMod-v2.0.0-debug.apk`):**
 ```text
-3a78e210403581c8f046fe786b6a5185557c87b480ec7676fad421b55ed4e11f
+7f17c094c8e060112c3a43220f3c36d82823dfccfef0d70d83928d8f28e48174
 ```
 
 ## Report a Bug or Content Removal Request
 
-- **Inside the app:** Go to **More → About → Report Bug or Material Issue** (supports attaching a screenshot and selecting **`Content Removal`**).
+- **Inside the app:** Go to **Studio → About → Report issue or content removal** (supports attaching a screenshot and selecting **`Content Removal`**).
 - **On GitHub:** Open an issue in the [Issues](https://github.com/waguri-paglu/atharv-mod-releases/issues) tab of this repository.
 
 ## Developer
