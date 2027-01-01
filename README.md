@@ -1,72 +1,62 @@
-# Atharv Mod — Official Releases
+# AIS Mod — Official Releases
 
-Public release hub for **Atharv Mod**, the custom student companion Android app for **Atharv International School**.
+Public release hub for **AIS Mod** (formerly *Atharv Mod*), an independent student study companion Android app for **Atharv International School**.
 
-> Source code stays private; this repository hosts public APK releases and changelogs only.
+> Source code stays private; this repository hosts public APK releases, SHA-256 digests, and changelogs only.
 
 ## Download Latest Release
 
-- **[Download Latest APK (Releases Page)](https://github.com/waguri-paglu/atharv-mod-releases/releases/latest)**
-- **Direct APK (`v2.0.0`):** [`AtharvMod-v2.0.0-debug.apk`](https://github.com/waguri-paglu/atharv-mod-releases/releases/download/v2.0.0/AtharvMod-v2.0.0-debug.apk)
+- **[Download Latest APK (Releases Page)](https://github.com/waguri-paglu/ais-mod-releases/releases/latest)**
+- **Current Published Release (`v1.6.7`, Build 14):** [`AtharvMod-v1.6.7-debug.apk`](https://github.com/waguri-paglu/ais-mod-releases/releases/download/v1.6.7/AtharvMod-v1.6.7-debug.apk) *(SHA-256: `dd9df188d93d0f0746554003bd8b84685d4cb738d399fb7c312d9309fc91722d`)*
+
+> **Note:** Starting with **`v1.7.0`**, the app rebrands to **AIS Mod** (`com.waguripaglu.aismod`) with a permanent signing key, the new liquid-glass **"A"** emblem, and compulsory in-app auto-updates directly from this repository (installs as a fresh app alongside pre-1.7 builds once; every update after that installs cleanly in-place).
 
 ## How to Install (Android 8.0+)
 
-1. Open the **[Latest Release](https://github.com/waguri-paglu/atharv-mod-releases/releases/latest)** page and tap the `.apk` file under **Assets**.
-2. Once downloaded, tap the `.apk` file in your notifications or **Downloads** folder.
-3. If Android asks, allow **Install unknown apps** for your browser or file manager, then tap **Install**.
-4. Open **Atharv Mod** and sign in with your Student ERP **Username** and **Password**.
+1. Open the **[Latest Release](https://github.com/waguri-paglu/ais-mod-releases/releases/latest)** page and tap the `.apk` asset.
+2. Open the downloaded `.apk` from your notifications or **Downloads** folder.
+3. If prompted, allow **Install unknown apps** for your browser or file manager, then tap **Install**.
+4. Open **AIS Mod** and sign in with your Student ERP **Username** and **Password**.
 
 ## Key Features & Content Library
 
-### 📚 Study Material Library (`747` Files • `71` Subfolders • **`10.41 GB`**)
-Recursive Google Drive browser with header Search button, frosted cross-folder Material Search overlay (folder-path breadcrumbs & direct folder jump), Drive link viewing for PDFs, and **permanent offline caching** for interactive `.json` assignment/Q&A documents:
-- **Chemistry (JEE) — `263` files:** UC Notes (42), Handwritten Notes (27), Inorganic Notes (51 — Amitabh Sharma Sir & Vishal Joshi Sir), Organic Notes (51 — Pankaj Sir EaJEE, Rohit Agarwal Sir & Surendra K Mishra Sir), Physical Notes (30 — Akhilesh Kumar Kanther Sir & Dr. Gopal Chaturvedi Sir), PW Arjuna/Lakshya/Prayas Modules (13), Reference Books (6), Varun Adv Revision (42).
-- **Maths (JEE) — `257` files:** Allen Class 12 JEE Modules (12), Extra/UC Notes (45), Handwritten Notes (24), Rajeev Rastogi Sir (62), Vikas Gupta Sir (71), PW Arjuna/Lakshya/Prayas Modules (13), Reference Books (10), Varun Adv Revision (19).
-- **Physics (JEE) — `205` files:** Extra/UC Notes (43), Handwritten Notes (36), Nithin Sachan Sir (77 incl. `INPHO`), PW Arjuna/Lakshya/Prayas Modules (14), Reference Books (10), Varun Adv Revision (22).
-- **School Homework & Assignments — `22` files:** Diwali Homework 11th (15), SA-1 Assignments (3), SA-2 Assignments (2 PDFs + 2 interactive JSON Q&A docs).
+### 📚 Study Material Library (`747+` Files • `71` Subfolders • **`10.41 GB`**)
+Recursive Google Drive browser with header **Search** button, frosted cross-folder Material Search overlay (symbol-agnostic fuzzy matching — `HC` = `H.C.` = `hc`, typo tolerant — with folder-path breadcrumbs and direct jump to CPT/PPT Results or JEE PYQs), Drive PDF viewing, and **permanent offline caching** for interactive `.json` assignment/Q&A docs:
+- **Chemistry (JEE) — `263` files** (UC Notes, Handwritten, Inorganic, Organic, Physical, Modules, Reference Books, Varun Adv Revision)
+- **Maths (JEE) — `257` files** (Allen Class 12 Modules, Extra/UC Notes, Handwritten, Rajeev Rastogi Sir, Vikas Gupta Sir, Modules, Reference Books, Varun Adv Revision)
+- **Physics (JEE) — `205` files** (Extra/UC Notes, Handwritten, Nithin Sachan Sir incl. `INPHO`, Modules, Reference Books, Varun Adv Revision)
+- **School Homework & Assignments — `22` files** (Diwali HW, SA-1 & SA-2 Assignments + interactive JSON Q&A docs)
+
+### 🎬 Video Lectures Hub *(in `v1.6.8+`)*
+- Nested folders & breadcrumbs synced live from Supabase with **linked Batch Notes & Class PPTs** jumping straight into the matching Docs folder.
+- **100% zero-WebView native Media3 ExoPlayer** streaming directly from Google Drive with `Auto / 480p / 720p / 1080p` quality switching, Picture-in-Picture, Skip Intro, clickable Chapters, and Timestamp Bookmarks.
+- Built-in **4-part parallel HTTP Range resumable downloader** saving offline MP4s into `Downloads/AISMod/` with Pause / Resume / Cancel, live MB/s + ETA, MP4 header verification, and `403` Drive fallback.
 
 ### 🗂 JEE PYQ Vault (`213` Papers • **`18,123`** Questions)
 - **`173` JEE Main (`2002–2025`)** + **`40` JEE Advanced (`2007–2026`)** — `6,041` Physics, `6,041` Chemistry, `6,041` Maths.
-- **`4,511` inline vector SVGs** (incl. `127` restored missing-in-question + `1,918` helpful visual diagrams) + `33` image diagrams — **`0` missing diagram flags**.
-- **Exact Class 11 sub-topic overlay:** **`7,961` tagged questions** across **`188` exact topics** (auto-updated over the air with SHA-256 cache refresh, zero APK update required).
-- **`2026/27 In-Syllabus Only` toggle**, offline batch downloads, bookmarks, practice mode, and official **`BONUS` / Marks to All** scoring (`52` questions).
+- **`4,511` inline vector SVGs** + `33` image diagrams — **`0` missing diagram flags**.
+- **Class 11 sub-topic overlay:** **`7,961` tagged questions** across **`188` exact topics** (auto-updated OTA with SHA-256 cache refresh).
+- **`2026/27 In-Syllabus Only` toggle**, offline downloads, bookmarks, practice mode, and official **`BONUS` / Marks to All** scoring (`52` questions).
 
 ### 📝 Institute Paper Solutions (`22` Papers • **`1,200`** Questions • `109` SVGs)
-- **CPT (9 papers, 75 Qs each = 675 Qs, 90 SVGs):** `CPT-02` to `CPT-10`
-- **MCPT (3 papers, 75 Qs each = 225 Qs, 16 SVGs):** `MCPT-01` to `MCPT-03`
-- **PPT (10 papers, 30 Qs each = 300 Qs, 3 SVGs):** `PPT-01`, `PPT-02`, `PPT-04`, `PPT-05`, `PPT-07`, `PPT-09` to `PPT-13`
+- **CPT (9 papers):** `CPT-02` to `CPT-10` (`75 Qs` each)
+- **MCPT (3 papers):** `MCPT-01` to `MCPT-03` (`75 Qs` each)
+- **PPT (10 papers):** `PPT-01`, `PPT-02`, `PPT-04`, `PPT-05`, `PPT-07`, `PPT-09` to `PPT-13` (`30 Qs` each)
+- **Verified `.json` Answer Key Priority:** Once a paper's `.json` solution is uploaded, Check Your Marks & Solutions grade by the `.json` answer and display an amber warning directly beneath the solution whenever the school notice key disagrees.
 
 ### 🧪 Smart CBT Mock Test Engine (`Study → Mock Drill`)
-- **6 Mock Modes:**
-  1. **Next CPT Prep** (`75 Qs • 25P/25C/25M • 3 hrs • JEE Main Only`, editable syllabus confirmation)
-  2. **Next PPT Prep** (`30 Qs • 10P/10C/10M • 1 hr • JEE Main Only`, editable syllabus confirmation)
-  3. **Full Syllabus CPT** (`75 Qs • 3 hrs • Adv+Mains / Mains / Adv`, cumulative chapter/topic cutoff)
-  4. **Full Syllabus PPT** (`30 Qs • 1 hr • Adv+Mains / Mains / Adv`, cumulative chapter/topic cutoff)
-  5. **Custom Mock Drill** (per-subject P/C/M question steppers, custom timer, exam source, and **45 Class 11 chapters / 188 brief topics** with separate Physics, Chemistry & Maths search boxes)
-  6. **Whole JEE Exam Paper** (exact JEE Main / Advanced paper by year & shift + custom timer)
-- **Home Mock Drill Tracker:** Cloud-synced `Completed`, `Quit Mid-Way`, and `Last Score` stats.
+- **6 Mock Modes:** Next CPT Prep (`75 Qs`), Next PPT Prep (`30 Qs`), Full Syllabus CPT (`75 Qs`), Full Syllabus PPT (`30 Qs`), Custom Mock Drill (3 independent P/C/M search boxes across 45 Class 11 chapters / 188 topics), and Whole JEE Exam Paper.
+- **Home Mock Drill Tracker:** Cloud-synced `Completed`, `Quit Mid-Way`, and `Last Score`.
 
-### ✨ Core App Features
-- **100% Zero-WebView Native LaTeX & Diagrams:** Textbook inline `JLatexMathDrawable` typesetting + synchronous `AndroidSVG` (zoomable light-paper cards), Markdown comparison tables, and zero Chromium WebView crashes.
-- **Home & Planner Dashboard:** Attendance/schedule summary, live announcements, upcoming exam countdown, 3-day answer key result watch (cloud score prediction), and interactive **Exam Performance Trend** chart.
-- **Exams & Toppers Analysis:** Competitive + Regular/Board exam breakdowns with score, rank, toppers leaderboard, OMR review, What-If simulator, and automatic Mistake Notebook sync.
-- **Atharv Mod 2.0 Spatial Liquid Glass UI:** Ground-up redesign with new liquid-chrome-glass **"A"** app logo, bundled **Space Grotesk** + **Inter** fonts, 6 architectural light mood wallpapers, opaque matte grouped sheets, and iOS 26 dual-capsule floating dock with real AGSL refraction.
-
-## Latest Changelog — `v2.0.0` (Build 16)
-
-- **Complete ground-up UI redesign** built from scratch: new liquid-chrome-glass **"A"** logo, static **Space Grotesk** & **Inter** fonts, sculpted diagonal architectural light wallpapers (6 dark/light moods), clean opaque matte grouped sheets, and iOS 26 dual-capsule floating dock (**Today / Exams / Library / Study** + detached **Studio** orb) with real AGSL refraction & Live Optics Studio.
-- Rebuilt **Sign In**, **Today**, **Exams**, **Library**, **Study**, and **Studio** screens from scratch while keeping zero-WebView `JLatexMathDrawable` + `AndroidSVG 1.4` math/diagram rendering.
-- Fixed nested scrolling crash on **Study → Mocks**, tightened active dock pill legibility, and kept Custom Mock Drill CTA on a single line.
-
-**SHA-256 (`AtharvMod-v2.0.0-debug.apk`):**
-```text
-7f17c094c8e060112c3a43220f3c36d82823dfccfef0d70d83928d8f28e48174
-```
+### ✨ Core Tech
+- **100% Zero-WebView UI:** Native `JLatexMathDrawable` inline typesetting + synchronous `AndroidSVG` diagrams + native Media3 `ExoPlayer`.
+- **Home & Planner Dashboard:** Attendance/schedule summary, live announcements, exam countdown, 3-day answer key result watch, and performance trend chart.
+- **Exams & Toppers Analysis:** Competitive & Regular/Board breakdowns, toppers leaderboard, OMR review, What-If simulator, and automatic Mistake Notebook sync.
 
 ## Report a Bug or Content Removal Request
 
-- **Inside the app:** Go to **Studio → About → Report issue or content removal** (supports attaching a screenshot and selecting **`Content Removal`**).
-- **On GitHub:** Open an issue in the [Issues](https://github.com/waguri-paglu/atharv-mod-releases/issues) tab of this repository.
+- **Inside the app:** **More → About → Report issue or content removal** (attach a screenshot and select **`Content Removal`**).
+- **On GitHub:** Open an issue in the [Issues](https://github.com/waguri-paglu/ais-mod-releases/issues) tab of this repository.
 
 ## Developer
 
