@@ -7,7 +7,7 @@ Public release hub for **AIS Mod** (formerly *Atharv Mod*), an independent stude
 ## Download Latest Release
 
 - **[Download Latest APK (Releases Page)](https://github.com/waguri-paglu/ais-mod-releases/releases/latest)**
-- **Current Published Release (`v1.6.7`, Build 14):** [`AtharvMod-v1.6.7-debug.apk`](https://github.com/waguri-paglu/ais-mod-releases/releases/download/v1.6.7/AtharvMod-v1.6.7-debug.apk) *(SHA-256: `dd9df188d93d0f0746554003bd8b84685d4cb738d399fb7c312d9309fc91722d`)*
+- **Current Published Release (`v1.7.5`, Build 22):** [`AISMod-v1.7.5-debug.apk`](https://github.com/waguri-paglu/ais-mod-releases/releases/download/v1.7.5/AISMod-v1.7.5-debug.apk) *(SHA-256: `345cf2828d11cd821503cfc98188e7641634cea66cabf38a0c9be9fca3b3fffb`)*
 
 > **Note:** Starting with **`v1.7.0`**, the app rebrands to **AIS Mod** (`com.waguripaglu.aismod`) with a permanent signing key, the new liquid-glass **"A"** emblem, and compulsory in-app auto-updates directly from this repository (installs as a fresh app alongside pre-1.7 builds once; every update after that installs cleanly in-place).
 
@@ -27,10 +27,14 @@ Recursive Google Drive browser with header **Search** button, frosted cross-fold
 - **Physics (JEE) — `205` files** (Extra/UC Notes, Handwritten, Nithin Sachan Sir incl. `INPHO`, Modules, Reference Books, Varun Adv Revision)
 - **School Homework & Assignments — `22` files** (Diwali HW, SA-1 & SA-2 Assignments + interactive JSON Q&A docs)
 
-### 🎬 Video Lectures Hub *(in `v1.6.8+`)*
+### 🎬 Video Lectures Hub
 - Nested folders & breadcrumbs synced live from Supabase with **linked Batch Notes & Class PPTs** jumping straight into the matching Docs folder.
-- **100% zero-WebView native Media3 ExoPlayer** streaming directly from Google Drive with `Auto / 480p / 720p / 1080p` quality switching, Picture-in-Picture, Skip Intro, clickable Chapters, and Timestamp Bookmarks.
+- **100% zero-WebView VLC-style Media3 ExoPlayer** (`TextureView`) streaming directly from Google Drive with fullscreen landscape, Hold-to-2x, double-tap ±10s seek, brightness/volume swipes, lock, Fit/Fill/Zoom, minimal Liquid Glass loader, thin VLC scrubber, `Auto / 480p / 720p / 1080p` quality switching, Picture-in-Picture, Skip Intro, clickable Chapters, and Timestamp Bookmarks.
 - Built-in **4-part parallel HTTP Range resumable downloader** saving offline MP4s into `Downloads/AISMod/` with Pause / Resume / Cancel, live MB/s + ETA, MP4 header verification, and `403` Drive fallback.
+
+### 💬 Support Tickets & 11-Category Alerts *(new in `v1.7.5`)*
+- **Private 2-Way Support Tickets (`More → About → Support Tickets`):** Open anonymous `AIS-XXXX` threads with optional contact info and screenshots, reply back-and-forth with admin directly in-app, and keep **closed threads permanently saved in history**.
+- **11 Dedicated Notification Channels (`More → Alerts`):** Per-category toggles for *Answer Keys*, *Exam Results*, *School Notices*, *Exam Reminders*, *Support Ticket Replies*, *AIS Mod Announcements*, *New Papers & Lectures*, *App Updates*, *Maintenance & Status*, *Focus Timer*, and *Downloads* with 15-min polling, deduplication, and zero-update runtime FCM support.
 
 ### 🗂 JEE PYQ Vault (`213` Papers • **`18,123`** Questions)
 - **`173` JEE Main (`2002–2025`)** + **`40` JEE Advanced (`2007–2026`)** — `6,041` Physics, `6,041` Chemistry, `6,041` Maths.
