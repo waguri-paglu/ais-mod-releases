@@ -7,9 +7,9 @@ Public release hub for **AIS Mod** (formerly *Atharv Mod*), an independent stude
 ## Download Latest Release
 
 - **[Download Latest APK (Releases Page)](https://github.com/waguri-paglu/ais-mod-releases/releases/latest)**
-- **Current Published Release (`v1.7.5`, Build 22):** [`AISMod-v1.7.5-debug.apk`](https://github.com/waguri-paglu/ais-mod-releases/releases/download/v1.7.5/AISMod-v1.7.5-debug.apk) *(SHA-256: `345cf2828d11cd821503cfc98188e7641634cea66cabf38a0c9be9fca3b3fffb`)*
+- **Current Published Release (`v1.7.5`, Build 22 — Release):** [`AISMod-v1.7.5.apk`](https://github.com/waguri-paglu/ais-mod-releases/releases/download/v1.7.5/AISMod-v1.7.5.apk) *(~12 MB • SHA-256: `2000d3460d8c80e2cce9e8a0672b67756f2d89ded287dcf806c9809668068712`)*
 
-> **Note:** Starting with **`v1.7.0`**, the app rebrands to **AIS Mod** (`com.waguripaglu.aismod`) with a permanent signing key, the new liquid-glass **"A"** emblem, and compulsory in-app auto-updates directly from this repository (installs as a fresh app alongside pre-1.7 builds once; every update after that installs cleanly in-place).
+> **Note:** Starting with **`v1.7.5`**, official downloads ship as a **signed, R8-minified Release APK** (`com.waguripaglu.aismod`, ~12 MB) with the permanent signing key, liquid-glass **"A"** emblem, live instant FCM push, and compulsory in-app auto-updates directly from this repository. If you previously installed a *debug* build (`com.waguripaglu.aismod.debug` or pre-1.7 *Atharv Mod*), uninstall it once after installing this Release APK — every future update installs cleanly in-place.
 
 ## How to Install (Android 8.0+)
 
